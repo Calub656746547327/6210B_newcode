@@ -1,0 +1,10 @@
+void intakeSpeed(int speed);
+void bottomSpeed(int speed);
+void clawSpeed(int speed);
+void liftSpeed(int speed);
+void liftChangeState(int direction);
+void liftSnapToNearestState(int direction);
+void liftDropAndRecover();
+void moveLiftToNearestState();
+void clawrotate(int speed);
+void clawRotateToState(int state, int velocity = 127);
