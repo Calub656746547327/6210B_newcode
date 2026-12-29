@@ -824,7 +824,7 @@ driveqc(-19,127);
  clawRotateToState(1);
   liftChangeState(1);
   driveqc(-5,127);
-  turn(178);
+  turn(178); 
   driveqc(-17,127);
 liftChangeState(-1);
 sleep(100);
